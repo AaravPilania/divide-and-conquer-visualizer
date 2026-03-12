@@ -40,7 +40,7 @@ No installation needed — just open the HTML file in a browser.
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/divide-and-conquer-visualizer.git
+git clone https://github.com/AaravPilania/divide-and-conquer-visualizer.git
 
 # Open in browser
 start index.html        # Windows
@@ -78,7 +78,7 @@ Each algorithm follows the **Divide and Conquer** paradigm:
                │  COMBINE
                ▼
       ┌─────────────────┐
-      │  FINAL SOLUTION  │
+      │  FINAL SOLUTION │
       └─────────────────┘
 ```
 
